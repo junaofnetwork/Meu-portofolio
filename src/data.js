@@ -14,7 +14,7 @@ export const profile = {
   photo: '/perfil.jpg',
   photoAlt: 'Foto de João Eduardo Brandenburg de Almeida',
   intro:
-    'Cursando Análise e Desenvolvimento de Sistemas na Multivix, técnico em Informática no Centro Estadual Vasco Coutinho e Full Stack Python na EBAC, com foco em back-end. Aberto a estágio.',
+    'Cursando Análise e Desenvolvimento de Sistemas na Multivix e Full Stack Python na EBAC, com foco em back-end. Técnico em Informática concluído no Centro Estadual Vasco Coutinho. Aberto a estágio.',
   education: [
     {
       label: 'Graduação',
@@ -26,7 +26,7 @@ export const profile = {
     {
       label: 'Formação técnica',
       role: 'Técnico em Informática',
-      status: 'Em andamento',
+      status: 'Concluído',
       name: 'Centro Estadual Vasco Coutinho',
       url: 'https://vascocoutinho.ceet.secti.es.gov.br/',
     },
@@ -51,7 +51,7 @@ export const profile = {
 }
 
 export const aboutParagraphs = [
-  'Sou o João Eduardo, de Vila Velha, no Espírito Santo. Estudo Análise e Desenvolvimento de Sistemas na Multivix, curso o técnico em Informática no Centro Estadual Vasco Coutinho e faço Full Stack Python na EBAC, com o estudo voltado para back-end em Python. Procuro um estágio em desenvolvimento para trabalhar com código no dia a dia.',
+  'Sou o João Eduardo, de Vila Velha, no Espírito Santo. Estudo Análise e Desenvolvimento de Sistemas na Multivix, concluí o técnico em Informática no Centro Estadual Vasco Coutinho e faço Full Stack Python na EBAC, com o estudo voltado para back-end em Python. Procuro um estágio em desenvolvimento para trabalhar com código no dia a dia.',
   'Antes da programação, trabalhei como digitalizador: organizava e tratava documentos, seguindo procedimento e cuidando da padronização. Os projetos abaixo são coisas que eu mesmo construí, do site institucional ao sistema com banco de dados. Alguns ainda estão em repositório privado; posso demonstrar numa conversa.',
 ]
 
