@@ -100,6 +100,8 @@ export const projects = [
     stack: ['PHP 8', 'MySQL', 'JavaScript', 'HTML', 'CSS', 'Apache'],
     repo: null,
     demo: null, // TODO: cole o link da demo, se houver uma URL pública.
+    image: '/projetos/orbita.jpg',
+    imageAlt: 'Timeline da Órbita com publicações, menu e busca da rede social',
   },
   {
     id: 'icloothes',
@@ -112,6 +114,8 @@ export const projects = [
     stack: ['JavaScript', 'Node.js', 'Express', 'MySQL', 'HTML', 'CSS', 'Capacitor'],
     repo: null,
     demo: null, // TODO: cole o link da demo, se houver uma URL pública.
+    image: '/projetos/iclothes.jpg',
+    imageAlt: 'Catálogo do IClothes com lojas em destaque e sacola do pedido',
   },
   {
     id: 'nexora',
@@ -124,6 +128,8 @@ export const projects = [
     stack: ['Node.js', 'Express', 'SQLite', 'JavaScript', 'Electron', 'Docker'],
     repo: null,
     demo: null, // TODO: cole o link da demo, se houver uma URL pública.
+    image: '/projetos/nexora.jpg',
+    imageAlt: 'Loja NEXORA Games com o jogo em destaque Neon Divide e o painel Pulse Match',
   },
   {
     id: 'docevila',
@@ -136,6 +142,8 @@ export const projects = [
     stack: ['Java', 'Java Swing', 'MySQL', 'DAO'],
     repo: 'https://github.com/junaofnetwork/DoceVila_project',
     demo: null, // aplicativo desktop; não há demo web.
+    image: '/projetos/docevila.jpg',
+    imageAlt: 'Dashboard do sistema desktop Doces da Vila, com menu lateral e resumo de estoque',
   },
   {
     id: 'portal-viagens',
@@ -148,6 +156,8 @@ export const projects = [
     stack: ['Next.js', 'React', 'TypeScript', 'CSS Modules'],
     repo: 'https://github.com/junaofnetwork/todolist',
     demo: 'https://todolist-dun.vercel.app',
+    image: '/projetos/portal-viagens.jpg',
+    imageAlt: 'Página inicial do Portal Viagens, com chamada para explorar destinos',
   },
   {
     id: 'barbearia',
@@ -160,6 +170,8 @@ export const projects = [
     stack: ['HTML', 'CSS', 'Bootstrap'],
     repo: 'https://github.com/junaofnetwork/Barbearia-Estilo-Livre',
     demo: null, // TODO: publique o site (GitHub Pages ou Vercel) e cole a URL aqui.
+    image: '/projetos/barbearia.jpg',
+    imageAlt: 'Página inicial da Barbearia Estilo Livre, com banner, apresentação e serviços',
   },
   {
     id: 'petstyle',
@@ -172,5 +184,7 @@ export const projects = [
     stack: ['JavaScript', 'React', 'Vite', 'Tailwind CSS'],
     repo: 'https://github.com/junaofnetwork/petstyle-loja-virtual',
     demo: null,
+    image: '/projetos/petstyle.jpg',
+    imageAlt: 'Tela atual do repositório PetStyle, ainda em construção, com páginas de estudo em React',
   },
 ]

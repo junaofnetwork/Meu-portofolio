@@ -36,13 +36,49 @@ function ProjectLinks({ project }) {
   )
 }
 
+function ProjectPreview({ project }) {
+  if (!project.image) {
+    return (
+      <div
+        className="mt-5 flex min-h-[9rem] items-center justify-center rounded-lg border border-dashed border-line bg-paper px-4 text-center text-sm text-muted"
+        aria-hidden="true"
+      >
+        Print em breve
+      </div>
+    )
+  }
+
+  const image = (
+    <img
+      src={project.image}
+      alt={project.imageAlt || `Captura de tela do projeto ${project.title}`}
+      className="aspect-[16/10] w-full object-cover object-top"
+      loading="lazy"
+      width="1400"
+      height="875"
+    />
+  )
+
+  return (
+    <figure className="mt-5 overflow-hidden rounded-lg border border-line bg-paper">
+      {project.demo ? (
+        <a href={project.demo} target="_blank" rel="noopener noreferrer">
+          {image}
+        </a>
+      ) : (
+        image
+      )}
+    </figure>
+  )
+}
+
 export default function Projects() {
   return (
     <section id="projetos" className="section">
       <div className="container-page">
         <h2 className="section-title">Projetos</h2>
         <p className="mt-3 max-w-2xl text-muted">
-          Casos com o contexto, o que eu construí e a stack. Projetos privados não têm link do repositório.
+          Casos com o contexto, o que eu construí e a stack. Cada card mostra uma captura da tela do projeto. Projetos privados não têm link do repositório.
         </p>
 
         <ul className="mt-10 space-y-8">
@@ -60,53 +96,37 @@ export default function Projects() {
                 ) : null}
               </div>
 
-              <div className="mt-5 grid gap-6 lg:grid-cols-[1fr_16rem]">
-                <div className="space-y-4 text-sm leading-relaxed sm:text-base">
-                  <div>
-                    <h4 className="text-xs font-semibold uppercase tracking-wide text-muted">
-                      Contexto
-                    </h4>
-                    <p className="mt-1 text-ink/90">{project.problem}</p>
-                  </div>
-                  <div>
-                    <h4 className="text-xs font-semibold uppercase tracking-wide text-muted">
-                      O que eu fiz
-                    </h4>
-                    <p className="mt-1 text-ink/90">{project.built}</p>
-                  </div>
-                  <div>
-                    <h4 className="text-xs font-semibold uppercase tracking-wide text-muted">
-                      Stack
-                    </h4>
-                    <ul className="mt-2 flex flex-wrap gap-2">
-                      {project.stack.map((tech) => (
-                        <li
-                          key={tech}
-                          className="rounded-full bg-paper px-2.5 py-1 text-xs font-medium text-ink sm:text-sm"
-                        >
-                          {tech}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <ProjectLinks project={project} />
-                </div>
+              <ProjectPreview project={project} />
 
-                {project.image ? (
-                  <img
-                    src={project.image}
-                    alt={`Captura de tela do projeto ${project.title}`}
-                    className="h-40 w-full rounded-lg object-cover lg:h-full"
-                    loading="lazy"
-                  />
-                ) : (
-                  <div
-                    className="flex min-h-[9rem] items-center justify-center rounded-lg border border-dashed border-line bg-paper px-4 text-center text-sm text-muted"
-                    aria-hidden="true"
-                  >
-                    Print em breve
-                  </div>
-                )}
+              <div className="mt-5 space-y-4 text-sm leading-relaxed sm:text-base">
+                <div>
+                  <h4 className="text-xs font-semibold uppercase tracking-wide text-muted">
+                    Contexto
+                  </h4>
+                  <p className="mt-1 text-ink/90">{project.problem}</p>
+                </div>
+                <div>
+                  <h4 className="text-xs font-semibold uppercase tracking-wide text-muted">
+                    O que eu fiz
+                  </h4>
+                  <p className="mt-1 text-ink/90">{project.built}</p>
+                </div>
+                <div>
+                  <h4 className="text-xs font-semibold uppercase tracking-wide text-muted">
+                    Stack
+                  </h4>
+                  <ul className="mt-2 flex flex-wrap gap-2">
+                    {project.stack.map((tech) => (
+                      <li
+                        key={tech}
+                        className="rounded-full bg-paper px-2.5 py-1 text-xs font-medium text-ink sm:text-sm"
+                      >
+                        {tech}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <ProjectLinks project={project} />
               </div>
             </li>
           ))}
